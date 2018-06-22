@@ -1,1 +1,1 @@
-Some Footer
+To be ignored, really. I'm just comparing the wiki system from both Github and BitBucket. 
