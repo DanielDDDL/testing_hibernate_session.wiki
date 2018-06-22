@@ -1,0 +1,1 @@
+This is just another page, so that i test out how github displays the wiki if we don't have a home. 
